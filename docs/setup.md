@@ -119,7 +119,7 @@ You will also find your API token that can be used for doing API calls. See dedi
 
 In the real time page you can connect directly to your boiler and get real time graphs.
 
-You will need to connect with your [Boiler's ID and password](connection#find-the-ip-address).
+You will need to connect with your [Boiler's ID and password](Install/connection#find-the-ip-address).
 See the [Real-time monitoring guide](Usage/real-time) for details.
 
 ![Realtime](../static/img/Realtime.png)

@@ -103,7 +103,7 @@ const config = {
             items: [
               {
                 label: 'Documentation',
-                to: '/docs/installation',
+                to: '/docs/Install/installation',
               },
             ],
           },
