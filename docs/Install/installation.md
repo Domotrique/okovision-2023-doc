@@ -125,3 +125,21 @@ If you didn't connect your boiler yet, here are the steps: [Connect Boiler](conn
 ---
 ## Open Okovision and start setup
 Open your browser and go to [http://localhost](http://localhost) (or your machine's IP address).
+
+## Security
+
+OkoVision is intended to run on a trusted local network. Do not expose it directly to the public internet; restrict access with your network firewall, and use a VPN or a properly secured HTTPS reverse proxy if remote access is needed. Change example database credentials after installation, keep your administrator password and [API token](../setup#about) private, and avoid sharing API request URLs because the token is included in the URL. Keep the host system and OkoVision installation up to date, and make regular backups of the database.
+
+## Project direction
+
+OkoVision is expected to be replaced by **Granulink** over time. The [Granulink beta](https://granulink.okostats.ovh) is available to try. Granulink is designed to import your OkoVision history, so you can continue using your existing data while moving to the new tool.
+
+The transition has two parts: Granulink reads the boiler logs for live monitoring, and you can separately import your OkoVision history. See the [Granulink guide for OkoVision users](https://granulink.okostats.ovh/aide/okovision) for the import steps and details about which data is included.
+
+![Diagram showing live boiler-log monitoring and optional OkoVision history import into Granulink](../../static/img/granulink-transition.svg)
+
+Granulink provides more advanced consumption monitoring, including daily pellet use, silo stock tracking, and an estimate of when to reorder. Its AI assistant can answer questions about your boiler and analyze its settings. AI features require your consent; Granulink says it does not modify your boiler settings automatically. Estimates depend on the available data.
+
+![Overview of Granulink consumption tracking, stock estimates, and consent-based AI assistance](../../static/img/granulink-features.svg)
+
+As Granulink is still in beta, features and behavior may change. Keep regular backups of your OkoVision data before trying a migration.

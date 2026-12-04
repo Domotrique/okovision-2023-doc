@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">Granulink monitoring features</title>
+  <desc id="desc">Consumption tracking, pellet stock and reorder estimates, and an AI assistant that offers explanations and suggestions with user consent and control.</desc>
+  <rect width="960" height="280" rx="24" fill="#f8fafc"/>
+  <text x="480" y="43" text-anchor="middle" fill="#0f172a" font-family="system-ui, sans-serif" font-size="21" font-weight="700">A clearer view of your heating</text>
+
+  <rect x="34" y="72" width="280" height="174" rx="18" fill="#fff" stroke="#bae6fd" stroke-width="2"/>
+  <circle cx="78" cy="117" r="23" fill="#e0f2fe"/>
+  <path d="M67 124V111M78 124V101M89 124V107" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+  <text x="115" y="112" fill="#0c4a6e" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Consumption</text>
+  <text x="58" y="161" fill="#334155" font-family="system-ui, sans-serif" font-size="15">Track daily pellet use and</text>
+  <text x="58" y="185" fill="#334155" font-family="system-ui, sans-serif" font-size="15">understand how it changes.</text>
+  <text x="58" y="220" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">Based on boiler readings</text>
+
+  <rect x="340" y="72" width="280" height="174" rx="18" fill="#fff" stroke="#bbf7d0" stroke-width="2"/>
+  <circle cx="384" cy="117" r="23" fill="#dcfce7"/>
+  <path d="M384 101V117L394 123M372 99H396M384 94V99" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="421" y="112" fill="#14532d" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Stock &amp; ordering</text>
+  <text x="364" y="161" fill="#334155" font-family="system-ui, sans-serif" font-size="15">Monitor silo stock and get</text>
+  <text x="364" y="185" fill="#334155" font-family="system-ui, sans-serif" font-size="15">an estimate of when to reorder.</text>
+  <text x="364" y="220" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">Estimates depend on your data</text>
+
+  <rect x="646" y="72" width="280" height="174" rx="18" fill="#fff" stroke="#ddd6fe" stroke-width="2"/>
+  <circle cx="690" cy="117" r="23" fill="#ede9fe"/>
+  <path d="M678 111H702M678 119H696M684 127H698" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/>
+  <text x="727" y="112" fill="#4c1d95" font-family="system-ui, sans-serif" font-size="18" font-weight="700">AI assistant</text>
+  <text x="670" y="161" fill="#334155" font-family="system-ui, sans-serif" font-size="15">Ask questions or request</text>
+  <text x="670" y="185" fill="#334155" font-family="system-ui, sans-serif" font-size="15">an analysis of your settings.</text>
+  <text x="670" y="220" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">You stay in control; consent required</text>
+</svg>
